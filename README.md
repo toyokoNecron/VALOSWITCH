@@ -19,7 +19,7 @@
 
 ## Скачать
 
-Готовый автономный EXE: [**VALOSWITCH.exe**](VALOSWITCH.exe)
+Готовая автономная сборка для Windows x64: [**Скачать последнюю версию**](https://github.com/toyokoNecron/VALOSWITCH/releases/latest)
 
 ## Сборка из исходников
 
